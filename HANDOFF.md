@@ -4,7 +4,7 @@
 A responsive React prototype for finding venues in Lagos (restaurants, cafés, lounges, photography studios, event spaces). It is a front end only. All data is hard-coded in `src/data.ts`.
 
 ## Stack
-React 18, TypeScript, Vite, Tailwind config present but most styling is plain CSS in `src/index.css`. Icons from lucide-react. Fonts: Plus Jakarta Sans (headings) and Inter (body) via @fontsource.
+React 19, TypeScript, Vite, Tailwind config present but most styling is plain CSS in `src/index.css`. Icons from lucide-react. Fonts: Plus Jakarta Sans (headings) and Inter (body) via @fontsource.
 
 ## Screens and routing
 Hash routing, handled in `src/App.tsx`:
