@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { AESTHETICS, VENUES, VENUE_TYPES } from './data';
+import { VENUES } from './data';
 import type { Venue, VenueType } from './data';
 import type { Filters, Prefs, SortKey, Span } from './logic';
 import { emptyFilters, parseQuery, prefsToFilters } from './logic';
@@ -55,7 +55,7 @@ export default function App() {
   const origin = useRef<string>(window.location.hash.startsWith('#venue/') ? 'explore' : window.location.hash.slice(1) || 'explore');
   const [vid, setVid] = useState<string | null>(() => venueFromHash()?.id ?? null);
   const [aes, setAes] = useState<string>(() => aesFromHash() ?? 'Warm minimal');
-  const timer = useRef<number>();
+  const timer = useRef<number | undefined>(undefined);
   const hasSearch = useRef(false);
 
   const go = useCallback((v: View, hash: string = v) => {
